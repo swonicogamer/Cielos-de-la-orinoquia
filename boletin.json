@@ -2,11 +2,24 @@
   "schemaVersion": 1,
   "id": "automatico",
   "title": "Noticias y recursos educativos · NASA",
-  "updated": "2026-11-20",
-  "reviewAfter": "2026-11-28",
-  "checkedAt": "2026-11-20T21:06:19.135016+00:00",
-  "latestNewsDate": "2026-11-18",
+  "updated": "2026-11-27",
+  "reviewAfter": "2026-12-05",
+  "checkedAt": "2026-11-27T21:58:28.175404+00:00",
+  "latestNewsDate": "2026-11-25",
   "articles": [
+    {
+      "title": "Europa Clipper de la NASA pasará cerca de la Tierra en su camino hacia una luna helada de Júpiter",
+      "url": "https://ciencia.nasa.gov/sistema-solar/europa-clipper-nasa-asistencia-gravitatoria-tierra/",
+      "date": "2026-11-25",
+      "summary": "Read this story in English here. La nave espacial de la misión Europa Clipper de la NASA pasará pronto cerca de la Tierra antes de emprender un viaje directo de varios años de duración hacia Júpiter, donde este orbitador investigará si el océano que se encuentra debajo de la corteza de hielo de la luna…",
+      "source": "NASA Ciencia · español",
+      "topic": "La Luna",
+      "glyph": "✦",
+      "meaning": "Recurso educativo relacionado con el tema; no es una explicación específica de este descubrimiento.",
+      "question": "¿Qué parte de la Luna está iluminada y qué parte podemos ver desde la Tierra?",
+      "activity": "Usen una pelota y una lámpara para representar las fases. La sombra de la Tierra no es la causa de las fases.",
+      "educationUrl": "https://spaceplace.nasa.gov/moon-phases/sp/"
+    },
     {
       "title": "Voyager 1: Un día luz",
       "url": "https://ciencia.nasa.gov/multimedia/voyager-1-un-dia-luz/",
@@ -32,19 +45,6 @@
       "question": "¿Qué midieron los investigadores y qué interpretación proponen?",
       "activity": "Identifiquen una evidencia, una explicación y algo que aún no se sabe. Escríbanlo en la bitácora.",
       "educationUrl": "https://spaceplace.nasa.gov/build-a-spacecraft/sp/"
-    },
-    {
-      "title": "Deslumbrados: Investigaciones de la NASA muestran cómo la historia antigua del Sol dio forma a la Tierra",
-      "url": "https://ciencia.nasa.gov/uncategorized/deslumbrados-investigaciones-de-la-nasa-muestran-como-la-historia-antigua-del-sol-dio-forma-a-la-tierra/",
-      "date": "2026-11-04",
-      "summary": "Situado en el centro de nuestro sistema solar, el Sol ejerce su influencia sobre todos los planetas que lo orbitan. En dos estudios recientes financiados por la NASA, los científicos han revelado cómo algunos acontecimientos en el pasado remoto de la historia del Sol pudieron haber contribuido a crear el clima único de la Tierra…",
-      "source": "NASA Ciencia · español",
-      "topic": "El Sol",
-      "glyph": "✦",
-      "meaning": "Recurso educativo relacionado con el tema; no es una explicación específica de este descubrimiento.",
-      "question": "¿Qué diferencia hay entre observar el Sol y observar una estrella de noche?",
-      "activity": "Dibujen el Sol y escriban qué quieren aprender. No observen el Sol con el telescopio ni con binoculares sin equipo solar adecuado y supervisión.",
-      "educationUrl": "https://spaceplace.nasa.gov/sun-heat/sp/"
     }
   ],
   "events": [],
